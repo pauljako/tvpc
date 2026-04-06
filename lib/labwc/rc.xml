@@ -1,0 +1,50 @@
+<labwc_config>
+
+  <keyboard>
+    <default />
+    <!-- Use a different terminal emulator -->
+    <keybind key="W-Return">
+      <action name="Execute" command="konsole" />
+    </keybind>
+
+    <keybind key="W-Escape">
+      <action name="Close" />
+    </keybind>
+
+    <keybind key="A-S-m">
+      <action name="HideCursor" />
+      <action name="WarpCursor" x="-1" y="-1" />
+    </keybind>
+
+    <keybind key="XF86_AudioLowerVolume">
+      <action name="Execute" command="pamixer -d 5" />
+    </keybind>
+    <keybind key="XF86_AudioRaiseVolume">
+      <action name="Execute" command="pamixer -i 5" />
+    </keybind>
+    <keybind key="XF86_AudioMute">
+      <action name="Execute" command="pamixer -t" />
+    </keybind>
+
+    <keybind key="XF86_AudioPlay">
+      <action name="Execute" command="playerctl play-pause" />
+    </keybind>
+    <keybind key="XF86_AudioStop">
+      <action name="Execute" command="playerctl stop" />
+    </keybind>
+    <keybind key="XF86_AudioNext">
+      <action name="Execute" command="playerctl next" />
+    </keybind>
+    <keybind key="XF86_AudioPrev">
+      <action name="Execute" command="playerctl previous" />
+    </keybind>
+  </keyboard>
+
+  <mouse>
+    <default />
+    <!-- Show a custom menu on desktop right click -->
+    <context name="Root">
+    </context>
+  </mouse>
+
+</labwc_config>
