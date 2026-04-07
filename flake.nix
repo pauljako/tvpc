@@ -5,7 +5,7 @@
     self,
     nixpkgs,
   }: {
-    nixosConfigurations.kiosk = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.Kiosk = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
         ./hardware
