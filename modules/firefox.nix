@@ -58,7 +58,7 @@
           Status = "locked";
         };
         "browser.sessionstore.resume_from_crash" = {
-          Value = true;
+          Value = false;
           Status = "locked";
         };
       };

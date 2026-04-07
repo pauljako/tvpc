@@ -17,26 +17,26 @@
     </keybind>
 
     <keybind key="XF86_AudioLowerVolume">
-      <action name="Execute" command="pamixer -d 5" />
+      <action name="Execute" command="swayosd-client --output-volume lower" />
     </keybind>
     <keybind key="XF86_AudioRaiseVolume">
-      <action name="Execute" command="pamixer -i 5" />
+      <action name="Execute" command="swayosd-client --output-volume raise" />
     </keybind>
     <keybind key="XF86_AudioMute">
-      <action name="Execute" command="pamixer -t" />
+      <action name="Execute" command="swayosd-client --output-volume mute-toggle" />
     </keybind>
 
     <keybind key="XF86_AudioPlay">
-      <action name="Execute" command="playerctl play-pause" />
+      <action name="Execute" command="swayosd-client --playerctl play-pause" />
     </keybind>
     <keybind key="XF86_AudioStop">
-      <action name="Execute" command="playerctl stop" />
+      <action name="Execute" command="swayosd-client --playerctl stop" />
     </keybind>
     <keybind key="XF86_AudioNext">
-      <action name="Execute" command="playerctl next" />
+      <action name="Execute" command="swayosd-client --playerctl next" />
     </keybind>
     <keybind key="XF86_AudioPrev">
-      <action name="Execute" command="playerctl previous" />
+      <action name="Execute" command="swayosd-client --playerctl previous" />
     </keybind>
   </keyboard>
 
