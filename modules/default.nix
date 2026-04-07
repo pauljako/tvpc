@@ -18,6 +18,8 @@
   #   useXkbConfig = true; # use xkb.options in tty.
   # };
 
+  console.keyMap = "de";
+
   # Enable the X11 windowing system.
   # services.xserver.enable = true;
 
