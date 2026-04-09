@@ -50,7 +50,7 @@
           "firefoxbeta@tampermonkey.net" = {
             jsonImport = [
               {
-                hash = "1:4a15c8d0c0e74f55a529092a8d530203ce887dd216c31cdd73b623ae7d883959";
+                hash = "1:114b2780c9d71ca1042ae4ac78811a3c21b6f55d049d30bf4d9c3d6901f4437c";
                 url = "http://localhost:8787/tampermonkey.json";
                 haltOnError = true;
                 installAsSystemScripts = false;
