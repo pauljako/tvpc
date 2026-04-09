@@ -14,12 +14,15 @@
     policies = {
       DisableTelemetry = true;
       DisableFirefoxStudies = true;
+      DisableProfileRefresh = true;
       DontCheckDefaultBrowser = true;
       DisablePocket = true;
       DisableFirefoxAccounts = true;
       DisableAccounts = true;
       TranslateEnabled = false;
+      SkipTermsOfUse = true; # Is this legal? I hope so...
       LocalNetworkAccess.Enabled = false;
+      PictureInPicture.Enabled = false;
       ExtensionSettings = let
         moz = short: "https://addons.mozilla.org/firefox/downloads/latest/${short}/latest.xpi";
       in {
