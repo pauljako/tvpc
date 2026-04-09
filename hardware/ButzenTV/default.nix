@@ -4,7 +4,6 @@
 {
   config,
   lib,
-  pkgs,
   modulesPath,
   ...
 }: {
@@ -12,13 +11,13 @@
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
 
+  boot.initrd.availableKernelModules = ["ata_piix" "uhci_hcd" "xen_blkfront" "vmw_pvscsi"];
+  boot.initrd.kernelModules = ["nvme"];
+
   fileSystems."/boot" = {
     device = "/dev/disk/by-uuid/3809-FB86";
     fsType = "vfat";
   };
-
-  boot.initrd.availableKernelModules = ["ata_piix" "uhci_hcd" "xen_blkfront" "vmw_pvscsi"];
-  boot.initrd.kernelModules = ["nvme"];
 
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/6e35996f-4691-4911-b95f-e397657e4f3f";

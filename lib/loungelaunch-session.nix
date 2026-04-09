@@ -15,7 +15,7 @@
     ${inputs.dial-reference.packages."${pkgs.stdenv.hostPlatform.system}".bridge}/bin/dial-bridge &
     ${
       inputs.dial-reference.packages."${pkgs.stdenv.hostPlatform.system}".server
-    }/bin/dialserver -F "${config.networking.hostName}" -U "tvpc-${config.networking.hostName}" &
+    }/bin/dialserver -F "${config.networking.hostName}" -U "tvpc-${config.networking.hostId}" &
     MOZ_ENABLE_WAYLAND=0 ${config.programs.firefox.package}/bin/firefox --kiosk file://${loungelaunch}/index.html
     ${pkgs.killall}/bin/killall python3
     ${pkgs.killall}/bin/killall dialserver

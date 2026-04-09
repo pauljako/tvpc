@@ -12,12 +12,16 @@
     nixpkgs,
     dial-reference,
   }: {
-    nixosConfigurations.Kiosk = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.ButzenTV = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = {inherit inputs;};
       modules = [
-        ./hardware
+        ./hardware/ButzenTV
         ./modules
+        {
+          networking.hostName = "ButzenTV";
+          networking.hostId = "137fa411";
+        }
       ];
     };
   };

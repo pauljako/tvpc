@@ -5,7 +5,6 @@
     ./boot.nix
   ];
 
-  networking.hostName = "Kiosk";
   networking.networkmanager.enable = true;
 
   time.timeZone = "Europe/Berlin";
