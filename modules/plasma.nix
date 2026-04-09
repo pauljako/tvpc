@@ -1,6 +1,7 @@
 {
   pkgs,
   config,
+  inputs,
   ...
 }: {
   # Enable Plasma
@@ -20,6 +21,7 @@
       (import ../lib/loungelaunch-session.nix {
         inherit pkgs;
         inherit config;
+        inherit inputs;
       })
     ];
   };

@@ -40,7 +40,11 @@
 
   users.users.kiosk = {
     isNormalUser = true;
-    extraGroups = ["wheel" "networkmanager" "input"];
+    extraGroups = [
+      "wheel"
+      "networkmanager"
+      "input"
+    ];
     description = "Kiosk User";
     initialPassword = "kiosk";
   };

@@ -7,7 +7,10 @@
   programs.firefox = {
     enable = true;
     package = pkgs.firefox;
-    languagePacks = ["de" "en-US"];
+    languagePacks = [
+      "de"
+      "en-US"
+    ];
     policies = {
       DisableTelemetry = true;
       DisableFirefoxStudies = true;
@@ -16,6 +19,7 @@
       DisableFirefoxAccounts = true;
       DisableAccounts = true;
       TranslateEnabled = false;
+      LocalNetworkAccess.Enabled = false;
       ExtensionSettings = let
         moz = short: "https://addons.mozilla.org/firefox/downloads/latest/${short}/latest.xpi";
       in {
@@ -60,6 +64,11 @@
         "browser.sessionstore.resume_from_crash" = {
           Value = false;
           Status = "locked";
+        };
+      };
+      Permissions = {
+        Autoplay = {
+          Default = "allow-audio-video";
         };
       };
     };
