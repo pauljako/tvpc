@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-25.11";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     dial-reference = {
       url = "github:pauljako/dial-reference";
       inputs.nixpkgs.follows = "nixpkgs";
