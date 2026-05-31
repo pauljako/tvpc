@@ -1,4 +1,8 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  config,
+  ...
+}: {
   imports = [
     ./plasma.nix
     ./firefox.nix
@@ -44,7 +48,7 @@
       "networkmanager"
       "input"
     ];
-    description = "Kiosk User";
+    description = config.networking.hostName;
     initialPassword = "kiosk";
   };
 
